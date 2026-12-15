@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Pearls Sickle Cell Initiative: Official Website
 
-## Getting Started
+The official website of the **Pearls Sickle Cell Initiative**, a nonprofit raising awareness and providing support for people living with sickle cell disease. **Built for the client** and live on their own domain.
 
-First, run the development server:
+**Live site:** [pearlssicklecellinitiative.com](https://www.pearlssicklecellinitiative.com/)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## Features
+
+- **Hero and mission**: a clear statement of the initiative's purpose, vision and mission.
+- **About us**: an introduction, core focus areas and achievements.
+- **About the founder**: biography sections and awards.
+- **Upcoming event**: event details with a **live countdown timer** and a call to action.
+- **Contact**: a phone link that calls with one tap on mobile.
+- A **fully responsive** layout with a dedicated mobile navigation menu.
+- A custom SVG icon set built as typed React components, with no icon library needed.
+- Optimised fonts and images through Next.js.
+
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Framework | Next.js 16 (App Router), React 19, TypeScript |
+| Styling | Tailwind CSS v4 |
+| Hosting | Vercel, with a custom domain |
+
+## Project structure
+
+```
+src/app/                     # layout (metadata, fonts) and the single-page site
+src/components/              # navbar, mobile nav, hero, vision & mission, contact, footer
+src/components/about-us/     # intro, core focus, achievements
+src/components/about-founder/# bios and awards
+src/components/event/        # event details and countdown
+src/components/ui/icons/     # custom typed SVG icon components
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Running it locally
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+git clone https://github.com/Isaacjosh23/pearls-sickle-cell.git
+cd pearls-sickle-cell
+npm install
+npm run dev   # http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built by **Ebhamen Joshua Isaac** · [GitHub](https://github.com/Isaacjosh23) · [LinkedIn](https://www.linkedin.com/in/joshua-ebhamen-4904aa344)
